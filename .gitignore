@@ -1,0 +1,10 @@
+# 依存パッケージ
+node_modules/
+
+# Playwrightの実行結果
+playwright-report/
+test-results/
+
+# ATRSアプリ本体（練習用なので除外）
+atrs-1.8.1.SP1.RELEASE/
+v1.8.1-FaRSeT-bug/
